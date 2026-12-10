@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+# Frontend
+node_modules/
+dist/
+# Logs
+*.log
+# OS files
+.DS_Store
+Thumbs.db

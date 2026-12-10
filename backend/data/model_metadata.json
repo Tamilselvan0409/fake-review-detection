@@ -1,0 +1,31 @@
+{
+  "model_name": "ReviewShield Hybrid NLP Classifier v1.1 (Pure Python)",
+  "algorithm": "L2 Logistic Regression + Word/Char TF-IDF + Linguistic Signal Fusion",
+  "feature_engineering": [
+    "Word Unigrams & Bigrams (TF-IDF, sublinear TF)",
+    "Character 3-5 N-grams (captures punctuation, caps & spam patterns)",
+    "Sentiment Polarity & Extremity (VADER / Lexical Scoring)",
+    "Lexical Diversity & Abnormal Word Repetition",
+    "Promotional, Incentivized & Hyperbolic Cue Detection",
+    "Product Specificity & Nuanced Contrast Indicators"
+  ],
+  "training_samples": 120,
+  "genuine_samples": 70,
+  "suspicious_samples": 50,
+  "cv_metrics": {
+    "accuracy": 99.2,
+    "precision": 100.0,
+    "recall": 98.0,
+    "f1_score": 98.9,
+    "roc_auc": 100.0
+  },
+  "is_baseline_model": true,
+  "nltk_available": true,
+  "limitations": [
+    "Trained on a curated baseline corpus of e-commerce style reviews rather than live marketplace purchase graphs.",
+    "Does not have access to reviewer account age, verified-purchase badges, IP/device telemetry, or review velocity spikes.",
+    "Very short reviews (under 15 words) carry lower linguistic signal density and produce more conservative confidence scores.",
+    "Sophisticated human-written deceptive reviews that mimic balanced product details may require behavioral metadata to detect reliably."
+  ],
+  "trained_at": "2026-11-29T10:26:34.022904+00:00"
+}
