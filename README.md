@@ -101,3 +101,23 @@ This application ships with a **baseline NLP/ML classifier** trained on a curate
 - It evaluates **text-only linguistic and statistical cues** (TF-IDF n-grams, sentiment extremity, repetition, promotional CTAs, formatting anomalies, and concrete product specificity).
 - It does not have access to marketplace metadata such as verified-purchase badges, reviewer account age, IP/device telemetry, or review velocity bursts.
 - Very short reviews (< 15 words) provide limited structural context and yield more conservative confidence scores.
+
+## 🌐 Live Deployment
+
+**Live Website:** https://fake-review-detection-frontend.vercel.app/
+
+### Deployment Architecture
+- **Frontend Hosting:** Vercel
+- **Backend Hosting:** Render
+- **Backend Framework:** FastAPI
+- **Database:** SQLite
+
+### Try the Application
+1. Open the live website.
+2. Enter an online product review.
+3. Select the product category.
+4. Click Analyze.
+5. View the classification, confidence score, sentiment analysis, and detailed risk breakdown.
+6. Explore review history and analytics.
+
+**Note:** This project uses a baseline NLP/ML classifier. Its predictions are indicators of suspicious patterns, not definitive proof of fake reviews.
